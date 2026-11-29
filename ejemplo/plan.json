@@ -1,0 +1,189 @@
+{
+ "fps": 30,
+ "acento": "#2E5BFF",
+ "fondo_pizarra": "azul",
+ "escenas": [
+  {
+   "tipo": "pizarra",
+   "inicio": 0,
+   "fin": 5.5,
+   "titulo_centro": {
+    "t": 0.1,
+    "texto": "Este video lo *editó* *Claude*",
+    "y": 90,
+    "tam": 76,
+    "cada": 0.08
+   },
+   "tarjetas": [
+    {
+     "t": 1.2,
+     "icono": "🎬",
+     "titulo": "Animaciones",
+     "sub": "solas"
+    },
+    {
+     "t": 1.6,
+     "icono": "🔊",
+     "titulo": "Sonidos",
+     "sub": "en su lugar"
+    },
+    {
+     "t": 2.0,
+     "icono": "✂️",
+     "titulo": "Cortes",
+     "sub": "sin editor",
+     "tipo": "ok",
+     "brilla": 3.2
+    }
+   ],
+   "tarjetas_y": 380
+  },
+  {
+   "tipo": "pizarra",
+   "inicio": 5.5,
+   "fin": 11.5,
+   "titulo_centro": {
+    "t": 5.6,
+    "texto": "Tú solo le *escribes*",
+    "y": 60,
+    "tam": 64
+   },
+   "chat": {
+    "t": 6.0,
+    "prompt": "Arma el video con esta voz y pon una píldora en cada idea",
+    "vel": 30,
+    "y": 230,
+    "respuestas": [
+     {
+      "t": 8.6,
+      "texto": "Leí tu voz palabra por palabra",
+      "carga": 0.6
+     },
+     {
+      "t": 9.6,
+      "texto": "Plan listo: escenas, píldoras y sonidos",
+      "carga": 0.6
+     }
+    ]
+   }
+  },
+  {
+   "tipo": "pizarra",
+   "inicio": 11.5,
+   "fin": 17.5,
+   "titulo_centro": {
+    "t": 11.6,
+    "texto": "Y él escribe el *plan*",
+    "y": 60,
+    "tam": 64
+   },
+   "codigo": {
+    "t": 12.0,
+    "titulo": "plan.json",
+    "y": 220,
+    "ancho": 1100,
+    "lineas": [
+     "{",
+     "  <span class='k'>\"tipo\"</span>: <span class='s'>\"pizarra\"</span>,",
+     "  <span class='k'>\"inicio\"</span>: <span class='n'>11.5</span>, <span class='k'>\"fin\"</span>: <span class='n'>17.5</span>,",
+     "  <span class='k'>\"pildoras\"</span>: [{<span class='k'>\"t\"</span>: <span class='n'>14.2</span>, <span class='k'>\"texto\"</span>: <span class='s'>\"Cada idea, una píldora\"</span>}]",
+     "}"
+    ],
+    "resaltar": [
+     {
+      "t": 14.0,
+      "linea": 3
+     }
+    ]
+   },
+   "pildoras": [
+    {
+     "t": 15.2,
+     "texto": "Tiempos exactos de tu voz",
+     "tipo": "ok"
+    }
+   ],
+   "pildoras_y": 760
+  },
+  {
+   "tipo": "pizarra",
+   "inicio": 17.5,
+   "fin": 22.5,
+   "contador": {
+    "t": 17.8,
+    "valor": 120,
+    "sufijo": "+",
+    "etiqueta": "animaciones en un video de 8 minutos",
+    "y": 250
+   },
+   "pildoras": [
+    {
+     "t": 19.4,
+     "texto": "Algo nuevo cada segundo",
+     "tipo": "ok"
+    },
+    {
+     "t": 20.4,
+     "texto": "Sin abrir un editor",
+     "tipo": "dato"
+    }
+   ],
+   "pildoras_y": 600
+  },
+  {
+   "tipo": "pizarra",
+   "inicio": 22.5,
+   "fin": 28,
+   "pildoras": [
+    {
+     "t": 25.4,
+     "texto": "Usa tu tarjeta de video",
+     "tipo": "ok"
+    }
+   ],
+   "titulo_centro": {
+    "t": 22.6,
+    "texto": "Así *funciona*",
+    "y": 70,
+    "tam": 72
+   },
+   "diagrama": {
+    "t": 23.0,
+    "cada": 0.6,
+    "pasos": [
+     {
+      "icono": "🎙️",
+      "titulo": "Tu voz",
+      "sub": "o tu guion"
+     },
+     {
+      "icono": "✳",
+      "titulo": "Claude",
+      "sub": "escribe el plan"
+     },
+     {
+      "icono": "🖥️",
+      "titulo": "El motor",
+      "sub": "dibuja cada cuadro"
+     },
+     {
+      "icono": "🎬",
+      "titulo": "Tu video",
+      "sub": "listo para subir"
+     }
+    ]
+   },
+   "pildoras_y": 760
+  }
+ ],
+ "sellos": [
+  {
+   "t": 26.0,
+   "dur": 1.8,
+   "texto": "GRATIS",
+   "sub": "Tuya para siempre",
+   "x": 1300,
+   "y": 780
+  }
+ ]
+}

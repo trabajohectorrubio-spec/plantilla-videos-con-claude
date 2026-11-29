@@ -1,0 +1,5 @@
+_trabajo/
+fotos/
+__pycache__/
+*.mp4
+!ejemplo/plan.mp4
